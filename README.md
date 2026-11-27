@@ -1,6 +1,107 @@
-﻿# AeroDebrief Public Releases
+# AeroDebrief — Unified DCS World Tactical Flight & Radio Debriefing
 
-Public binary distribution repository for **AeroDebrief** (releases and beta channels).
+> **Applicable Release:** `v1.0.1` (`beta` channel) • **Updated:** `2026-11-27T16:25:34Z`
 
-- **Latest Stable:** https://github.com/shalevohad/aerodebrief-releases/releases/latest/download/AeroDebrief.exe
-- **Latest Beta:** https://github.com/shalevohad/aerodebrief-releases/releases/download/beta-latest/AeroDebrief.exe
+**AeroDebrief** is an all-in-one tactical post-flight and live debriefing suite built for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and virtual squadrons. It runs as a self-contained Windows application that synchronizes **3D Tacview flight telemetry**, **multi-channel SimpleRadio Standalone (SRS) radio communications**, **live DVR time-shift**, and **RF spectrum & dogfight analytics** in one unified workspace—without requiring any server-side recording mods.
+
+[![Release Version](https://img.shields.io/badge/Version-v1.0.1-0284C7)](#direct-downloads--checksum-verification)
+[![Distribution Channel](https://img.shields.io/badge/Channel-beta-22C55E)](#joining-the-beta-team)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A)](#system-requirements)
+[![User Wiki](https://img.shields.io/badge/Docs-User%20Wiki-38BDF8)](https://github.com/shalevohad/aerodebrief-releases/wiki)
+
+---
+
+## What AeroDebrief Does
+
+- **3D Tacview Battlefield & Tactical Vectors:** Replay `.acmi`, `.zip.acmi`, and `.aerodebrief.zip` sorties—or stream live Tacview telemetry—over 3D terrain relief with 6-DOF aircraft attitude, `Free Orbit` / `Follow Unit` / `Cockpit` / `Dogfight` cameras, **Heading**, **Velocity**, and **Pilot Line-of-Sight (LOS)** vectors (`1` / `2` / `5` min), **Altitude History** curtains, **90° G-force lift vectors**, NATO ground/SAM threat domes, and a **Primary vs Secondary** target engagement HUD.
+- **Multi-Channel SRS Audio Studio & DVR:** Capture and replay every radio frequency and multi-crew aircraft intercom simultaneously. Pin priority networks, auto-pin primary coalition control channels, solo or mute individual frequencies/pilots/seats, inspect stepped-on transmissions (`Clash Radar`), and scrub a color-coded multi-peak DVR waveform with live spectral analysis.
+- **Multi-Server Live Recording & Scheduled Sorties:** Supervise up to **8** live DCS/SRS servers at once from the Windows System Tray. Time-shift live missions with DVR rewind while recording continues in the background, or schedule automated squadron mission recordings in advance.
+- **Built-In Radio Recording Privacy:** Automatically honors each pilot's SRS recording-consent preference (`AllowRecord`), applying real-time voice masking and displaying clear `NO-REC` / `MASKED` indicators whenever a participant opts out of voice recording.
+- **Zero-Dependency Single Executable:** Ships as a single self-contained `AeroDebrief.exe` with built-in SHA-256 verified auto-updates—no external runtimes, codecs, or database installers required.
+
+---
+
+## System Requirements
+
+| Component | Requirement |
+| :--- | :--- |
+| **Operating System** | Windows 10 (version 1903+) or Windows 11 (**64-bit / x64**) |
+| **Browser** | Modern Chromium-based browser (Microsoft Edge, Google Chrome, Brave) or Firefox with WebGL 2 enabled |
+| **Memory & Disk** | 8 GB RAM minimum (16 GB recommended for large multi-hour 3D sorties); 500 MB free disk space plus archive storage |
+| **External Runtimes** | **None required** — `AeroDebrief.exe` is 100% self-contained |
+
+---
+
+## Direct Downloads & Checksum Verification
+
+### Stable Release (`releases` channel)
+- **Latest Stable `AeroDebrief.exe`:** [Download Latest Stable Release](https://github.com/shalevohad/aerodebrief-releases/releases/latest/download/AeroDebrief.exe)
+- **Stable SHA-256 Checksums:** [`SHA256SUMS.txt` (Latest Stable)](https://github.com/shalevohad/aerodebrief-releases/releases/latest/download/SHA256SUMS.txt)
+- **All Releases Page:** [Browse All Releases](https://github.com/shalevohad/aerodebrief-releases/releases)
+
+### Rolling Beta Build (`beta` channel)
+- **Latest Beta `AeroDebrief.exe`:** [Download Rolling Beta (`beta-latest`)](https://github.com/shalevohad/aerodebrief-releases/releases/download/beta-latest/AeroDebrief.exe)
+- **Beta SHA-256 Checksums:** [`SHA256SUMS.txt` (`beta-latest`)](https://github.com/shalevohad/aerodebrief-releases/releases/download/beta-latest/SHA256SUMS.txt)
+
+### Verify Your Download (PowerShell)
+Before first launch, you can verify the integrity of `AeroDebrief.exe` against `SHA256SUMS.txt` in PowerShell:
+
+```powershell
+Get-FileHash .\AeroDebrief.exe -Algorithm SHA256
+Get-Content .\SHA256SUMS.txt
+```
+
+Confirm that the 64-character SHA-256 hash printed by `Get-FileHash` matches the hash listed in `SHA256SUMS.txt`.
+
+---
+
+## Installation & Quick Start
+
+1. **Place the Executable:** Create a dedicated folder (for example `C:\AeroDebrief\`) and move `AeroDebrief.exe` into it.
+2. **Launch AeroDebrief:** Double-click `AeroDebrief.exe`. If Windows SmartScreen prompts on a newly published build, click **More info** -> **Run anyway** after verifying the SHA-256 checksum above.
+3. **System Tray & Dashboard:** AeroDebrief starts its local background daemon in the **Windows System Tray** (radar icon near your system clock) and automatically opens the **AeroDebrief Web Dashboard** in your default browser.
+4. **Start Flying or Debriefing:**
+   - Open **Connect Hub** to browse online DCS servers, connect to a live SRS/Tacview server, or import existing `.acmi` / `.zip.acmi` / `.aerodebrief.zip` recordings.
+   - Right-click the **AeroDebrief System Tray icon** anytime to reopen the Web Dashboard, check for updates, toggle **Start with Windows**, or exit cleanly.
+
+---
+
+## Joining the Beta Team
+
+Early-access builds and live recording capabilities during the Beta program use hardware-bound workstation enrollment:
+
+1. **Enroll via the Portal or Dashboard:**
+   - Visit the **[AeroDebrief Beta Enrollment Portal](https://aerodebrief-licensing.shalev-ohad.workers.dev/)**, or launch `AeroDebrief.exe` and use the built-in **Beta Program Activation** screen in the Web Dashboard.
+2. **Submit Your Details & Hardware ID:**
+   - Copy your workstation's **Hardware ID (HWID)** from the AeroDebrief activation screen (`Copy HWID`) and submit your **Full Name**, **Email**, and **Squadron / Unit**.
+3. **Approval Workflow:**
+   - Your workstation starts in **`Pending`** status while reviewed by the AeroDebrief team. The dashboard polls automatically—or click **`Refresh Status`** once approved to unlock full access immediately.
+4. **Switching Between `Release` and `Beta` Channels:**
+   - Approved Beta testers can switch update channels anytime in **Daemon Manager / Settings** inside the Web Dashboard or from the **System Tray** update menu (`releases` for verified stable builds, `beta` for early-access features).
+
+---
+
+## Built-In Auto-Updates
+
+AeroDebrief checks your selected distribution channel (`releases` or `beta`) at startup and periodically in the background:
+
+- When a newer version is available, an update banner appears in the Web Dashboard (**`Update Now`** or **`Later`**) and in the **Windows System Tray** menu.
+- Clicking **`Update Now`** downloads the new `AeroDebrief.exe` over HTTPS, verifies its **SHA-256 checksum** before touching your installation, atomically replaces the executable, and restarts AeroDebrief seamlessly.
+
+---
+
+## End-to-End User Wiki Guides
+
+Explore the complete operational documentation in the **[AeroDebrief User Wiki](https://github.com/shalevohad/aerodebrief-releases/wiki)**:
+
+1. **[Wiki Home & Operational Overview](https://github.com/shalevohad/aerodebrief-releases/wiki/Home)** — How the System Tray Daemon, Connect Hub, and Debrief Studio fit together for pilots and instructors.
+2. **[Installation & Beta Program Enrollment](https://github.com/shalevohad/aerodebrief-releases/wiki/Installation-and-Beta-Program-Enrollment)** — Step-by-step setup, Beta Portal (`https://aerodebrief-licensing.shalev-ohad.workers.dev/`), HWID approval states, and switching Release/Beta channels.
+3. **[Live SRS & Tacview Recording](https://github.com/shalevohad/aerodebrief-releases/wiki/Live-SRS-and-Tacview-Recording)** — Connecting via Server Browser or Direct IP, multi-server recording, live DVR rewind, and `Stop & Save` archiving.
+4. **[Scheduled Recordings](https://github.com/shalevohad/aerodebrief-releases/wiki/Scheduled-Recordings)** — Automating squadron mission recordings with start/end windows in Connect Hub.
+5. **[3D Tacview Debrief & Tactical Vectors](https://github.com/shalevohad/aerodebrief-releases/wiki/3D-Tacview-Debrief-and-Tactical-Vectors)** — Loading missions, 3D cameras, Heading/Velocity/Pilot LOS vectors, Altitude History curtains, SAM domes, and Dogfight HUD.
+6. **[Audio Studio & Radio Consent](https://github.com/shalevohad/aerodebrief-releases/wiki/Audio-Studio-and-Radio-Consent)** — Pinned Mix, auto-pinned control channels, `Mute All` & `SOLO`, Active Now vs History roster, DVR waveforms, and `NO-REC / MASKED` privacy protection.
+7. **[Auto-Updates & Troubleshooting](https://github.com/shalevohad/aerodebrief-releases/wiki/Auto-Updates-and-Troubleshooting)** — Managing updates, `%APPDATA%\AeroDebrief` logs and archive folders, port/firewall tips, and FAQ.
+
+---
+
+*AeroDebrief `v1.0.1` (`beta`) — Last updated `2026-11-27T16:25:34Z`.*
