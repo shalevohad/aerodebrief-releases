@@ -1,6 +1,6 @@
 # AeroDebrief — Unified DCS World Tactical Flight & Radio Debriefing
 
-> **Applicable Release:** `v1.0.1` (`beta` channel) • **Updated:** `2026-11-27T16:25:34Z`
+> **Applicable Release:** `v1.0.1` (`beta` channel) • **Updated:** `2026-11-28T08:37:41Z`
 
 **AeroDebrief** is an all-in-one tactical post-flight and live debriefing suite built for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and virtual squadrons. It runs as a self-contained Windows application that synchronizes **3D Tacview flight telemetry**, **multi-channel SimpleRadio Standalone (SRS) radio communications**, **live DVR time-shift**, and **RF spectrum & dogfight analytics** in one unified workspace—without requiring any server-side recording mods.
 
@@ -68,14 +68,14 @@ Confirm that the 64-character SHA-256 hash printed by `Get-FileHash` matches the
 
 ## Joining the Beta Team
 
-Early-access builds and live recording capabilities during the Beta program use hardware-bound workstation enrollment:
+Early-access builds and live recording capabilities during the Beta program use transparent workstation enrollment initiated directly from `AeroDebrief.exe`:
 
-1. **Enroll via the Portal or Dashboard:**
-   - Visit the **[AeroDebrief Beta Enrollment Portal](https://aerodebrief-licensing.shalev-ohad.workers.dev/)**, or launch `AeroDebrief.exe` and use the built-in **Beta Program Activation** screen in the Web Dashboard.
-2. **Submit Your Details & Hardware ID:**
-   - Copy your workstation's **Hardware ID (HWID)** from the AeroDebrief activation screen (`Copy HWID`) and submit your **Full Name**, **Email**, and **Squadron / Unit**.
+1. **Download & Launch `AeroDebrief.exe` First:**
+   - Download `AeroDebrief.exe` above, place it in a permanent folder (such as `C:\AeroDebrief\`), and launch it so the System Tray daemon opens the **Workstation Beta Enrollment** screen in your browser.
+2. **Submit Enrollment from AeroDebrief:**
+   - Enter your **Full Name**, **Email**, and **Squadron / Unit** directly inside AeroDebrief and click **`Submit Enrollment`**—or click **`Open Registration Page`** inside AeroDebrief to complete your enrollment in the **[AeroDebrief Beta Enrollment Portal](https://aerodebrief-licensing.shalev-ohad.workers.dev/)** with your workstation token attached automatically.
 3. **Approval Workflow:**
-   - Your workstation starts in **`Pending`** status while reviewed by the AeroDebrief team. The dashboard polls automatically—or click **`Refresh Status`** once approved to unlock full access immediately.
+   - Your workstation starts in **`Pending`** status while reviewed by the AeroDebrief team. The dashboard checks automatically—or click **`Refresh Status`** once approved to unlock full access immediately.
 4. **Switching Between `Release` and `Beta` Channels:**
    - Approved Beta testers can switch update channels anytime in **Daemon Manager / Settings** inside the Web Dashboard or from the **System Tray** update menu (`releases` for verified stable builds, `beta` for early-access features).
 
@@ -95,7 +95,7 @@ AeroDebrief checks your selected distribution channel (`releases` or `beta`) at 
 Explore the complete operational documentation in the **[AeroDebrief User Wiki](https://github.com/shalevohad/aerodebrief-releases/wiki)**:
 
 1. **[Wiki Home & Operational Overview](https://github.com/shalevohad/aerodebrief-releases/wiki/Home)** — How the System Tray Daemon, Connect Hub, and Debrief Studio fit together for pilots and instructors.
-2. **[Installation & Beta Program Enrollment](https://github.com/shalevohad/aerodebrief-releases/wiki/Installation-and-Beta-Program-Enrollment)** — Step-by-step setup, Beta Portal (`https://aerodebrief-licensing.shalev-ohad.workers.dev/`), HWID approval states, and switching Release/Beta channels.
+2. **[Installation & Beta Program Enrollment](https://github.com/shalevohad/aerodebrief-releases/wiki/Installation-and-Beta-Program-Enrollment)** — Step-by-step setup, app-initiated Beta enrollment, workstation approval states, and switching Release/Beta channels.
 3. **[Live SRS & Tacview Recording](https://github.com/shalevohad/aerodebrief-releases/wiki/Live-SRS-and-Tacview-Recording)** — Connecting via Server Browser or Direct IP, multi-server recording, live DVR rewind, and `Stop & Save` archiving.
 4. **[Scheduled Recordings](https://github.com/shalevohad/aerodebrief-releases/wiki/Scheduled-Recordings)** — Automating squadron mission recordings with start/end windows in Connect Hub.
 5. **[3D Tacview Debrief & Tactical Vectors](https://github.com/shalevohad/aerodebrief-releases/wiki/3D-Tacview-Debrief-and-Tactical-Vectors)** — Loading missions, 3D cameras, Heading/Velocity/Pilot LOS vectors, Altitude History curtains, SAM domes, and Dogfight HUD.
@@ -104,4 +104,4 @@ Explore the complete operational documentation in the **[AeroDebrief User Wiki](
 
 ---
 
-*AeroDebrief `v1.0.1` (`beta`) — Last updated `2026-11-27T16:25:34Z`.*
+*AeroDebrief `v1.0.1` (`beta`) — Last updated `2026-11-28T08:37:41Z`.*
