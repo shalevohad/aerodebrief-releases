@@ -1,13 +1,14 @@
 # AeroDebrief — Unified DCS World Tactical Flight & Radio Debriefing
 
-> **Applicable Release:** `v1.0.2` (`beta` channel) • **Updated:** `2026-11-28T10:17:06Z`
+> **Applicable Release:** `v1.0.3` (`beta` channel) • **Updated:** `2026-11-28T12:36:32Z`
 
 **AeroDebrief** is an all-in-one tactical post-flight and live debriefing suite built for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and virtual squadrons. It runs as a self-contained Windows application that synchronizes **3D Tacview flight telemetry**, **multi-channel SimpleRadio Standalone (SRS) radio communications**, **live DVR time-shift**, and **RF spectrum & dogfight analytics** in one unified workspace—without requiring any server-side recording mods.
 
-[![Release Version](https://img.shields.io/badge/Version-v1.0.2-0284C7)](#direct-downloads--checksum-verification)
+[![Release Version](https://img.shields.io/badge/Version-v1.0.3-0284C7)](#direct-downloads--checksum-verification)
 [![Distribution Channel](https://img.shields.io/badge/Channel-beta-22C55E)](#joining-the-beta-team)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A)](#system-requirements)
 [![User Wiki](https://img.shields.io/badge/Docs-User%20Wiki-38BDF8)](https://github.com/shalevohad/aerodebrief-releases/wiki)
+[![Buy Me a Coffee](https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=000000)](https://buymeacoffee.com/shalevohad)
 
 ---
 
@@ -85,8 +86,14 @@ Early-access builds and live recording capabilities during the Beta program use 
 
 AeroDebrief checks your selected distribution channel (`releases` or `beta`) at startup and periodically in the background:
 
-- When a newer version is available, an update banner appears in the Web Dashboard (**`Update Now`** or **`Later`**) and in the **Windows System Tray** menu.
-- Clicking **`Update Now`** downloads the new `AeroDebrief.exe` over HTTPS, verifies its **SHA-256 checksum** before touching your installation, atomically replaces the executable, and restarts AeroDebrief seamlessly.
+- When a newer version is available, AeroDebrief notifies you directly from the **Windows System Tray** (so you can update immediately without opening a browser) as well as in the Web Dashboard (**`Update & Restart Now`** or **`Later`**).
+- Clicking **`Update & Restart Now`** streams the new `AeroDebrief.exe` over HTTPS with a live download progress bar, verifies its **SHA-256 checksum** before touching your installation, atomically replaces the executable, restarts AeroDebrief automatically, and confirms the newly running version on startup.
+
+---
+
+## Support AeroDebrief
+
+If AeroDebrief helps your virtual squadron debrief missions and train sharper together, you can optionally support ongoing development on **[Buy Me a Coffee](https://buymeacoffee.com/shalevohad)**.
 
 ---
 
@@ -101,7 +108,8 @@ Explore the complete operational documentation in the **[AeroDebrief User Wiki](
 5. **[3D Tacview Debrief & Tactical Vectors](https://github.com/shalevohad/aerodebrief-releases/wiki/3D-Tacview-Debrief-and-Tactical-Vectors)** — Loading missions, 3D cameras, Heading/Velocity/Pilot LOS vectors, Altitude History curtains, SAM domes, and Dogfight HUD.
 6. **[Audio Studio & Radio Consent](https://github.com/shalevohad/aerodebrief-releases/wiki/Audio-Studio-and-Radio-Consent)** — Pinned Mix, auto-pinned control channels, `Mute All` & `SOLO`, Active Now vs History roster, DVR waveforms, and `NO-REC / MASKED` privacy protection.
 7. **[Auto-Updates & Troubleshooting](https://github.com/shalevohad/aerodebrief-releases/wiki/Auto-Updates-and-Troubleshooting)** — Managing updates, `%APPDATA%\AeroDebrief` logs and archive folders, port/firewall tips, and FAQ.
+8. **[Questions & Answers (Q&A)](https://github.com/shalevohad/aerodebrief-releases/wiki/Questions-and-Answers)** — Common questions about Beta enrollment, multi-user SRS & Tacview connections, voice privacy masking, archive sharing, and support.
 
 ---
 
-*AeroDebrief `v1.0.2` (`beta`) — Last updated `2026-11-28T10:17:06Z`.*
+*AeroDebrief `v1.0.3` (`beta`) — Last updated `2026-11-28T12:36:32Z`.*
