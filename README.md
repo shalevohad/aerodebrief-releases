@@ -1,10 +1,10 @@
 # AeroDebrief — Unified DCS World Tactical Flight & Radio Debriefing
 
-> **Applicable Release:** `v1.0.3` (`beta` channel) • **Updated:** `2026-11-28T12:36:32Z`
+> **Applicable Release:** `v1.0.4` (`beta` channel) • **Updated:** `2026-11-29T13:01:10Z`
 
 **AeroDebrief** is an all-in-one tactical post-flight and live debriefing suite built for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and virtual squadrons. It runs as a self-contained Windows application that synchronizes **3D Tacview flight telemetry**, **multi-channel SimpleRadio Standalone (SRS) radio communications**, **live DVR time-shift**, and **RF spectrum & dogfight analytics** in one unified workspace—without requiring any server-side recording mods.
 
-[![Release Version](https://img.shields.io/badge/Version-v1.0.3-0284C7)](#direct-downloads--checksum-verification)
+[![Release Version](https://img.shields.io/badge/Version-v1.0.4-0284C7)](#direct-downloads--checksum-verification)
 [![Distribution Channel](https://img.shields.io/badge/Channel-beta-22C55E)](#joining-the-beta-team)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A)](#system-requirements)
 [![User Wiki](https://img.shields.io/badge/Docs-User%20Wiki-38BDF8)](https://github.com/shalevohad/aerodebrief-releases/wiki)
@@ -14,7 +14,7 @@
 
 ## What AeroDebrief Does
 
-- **3D Tacview Battlefield & Tactical Vectors:** Replay `.acmi`, `.zip.acmi`, and `.aerodebrief.zip` sorties—or stream live Tacview telemetry—over 3D terrain relief with 6-DOF aircraft attitude, `Free Orbit` / `Follow Unit` / `Cockpit` / `Dogfight` cameras, **Heading**, **Velocity**, and **Pilot Line-of-Sight (LOS)** vectors (`1` / `2` / `5` min), **Altitude History** curtains, **90° G-force lift vectors**, NATO ground/SAM threat domes, and a **Primary vs Secondary** target engagement HUD.
+- **3D Tacview Battlefield & Tactical Vectors:** Replay `.acmi`, `.zip.acmi`, and `.aerodebrief.zip` sorties—or stream live Tacview telemetry—over 3D terrain relief with 6-DOF aircraft attitude, `Free Orbit` / `Follow Unit` / `Cockpit` / `Dogfight` cameras, **Heading**, **Velocity**, and **Pilot Line-of-Sight (LOS)** vectors (`1` / `2` / `5` min), **Altitude History** curtains, **90° G-force lift vectors**, NATO ground/SAM threat domes, a **Primary vs Secondary** target engagement HUD, and one-click **`Sync Tacview`** bidirectional pairing with Tacview Desktop (auto-provisioned directly from the single `AeroDebrief.exe` with no separate add-on installer).
 - **Multi-Channel SRS Audio Studio & DVR:** Capture and replay every radio frequency and multi-crew aircraft intercom simultaneously. Pin priority networks, auto-pin primary coalition control channels, solo or mute individual frequencies/pilots/seats, inspect stepped-on transmissions (`Clash Radar`), and scrub a color-coded multi-peak DVR waveform with live spectral analysis.
 - **Multi-Server Live Recording & Scheduled Sorties:** Supervise up to **8** live DCS/SRS servers at once from the Windows System Tray. Time-shift live missions with DVR rewind while recording continues in the background, or schedule automated squadron mission recordings in advance.
 - **Built-In Radio Recording Privacy:** Automatically honors each pilot's SRS recording-consent preference (`AllowRecord`), applying real-time voice masking and displaying clear `NO-REC` / `MASKED` indicators whenever a participant opts out of voice recording.
@@ -112,4 +112,4 @@ Explore the complete operational documentation in the **[AeroDebrief User Wiki](
 
 ---
 
-*AeroDebrief `v1.0.3` (`beta`) — Last updated `2026-11-28T12:36:32Z`.*
+*AeroDebrief `v1.0.4` (`beta`) — Last updated `2026-11-29T13:01:10Z`.*
