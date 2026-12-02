@@ -1,10 +1,10 @@
 # AeroDebrief — Unified DCS World Tactical Flight & Radio Debriefing
 
-> **Applicable Release:** `v1.0.4` (`beta` channel) • **Updated:** `2026-11-29T13:01:10Z`
+> **Applicable Release:** `v1.0.5` (`beta` channel) • **Updated:** `2026-12-02T10:54:40Z`
 
 **AeroDebrief** is an all-in-one tactical post-flight and live debriefing suite built for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and virtual squadrons. It runs as a self-contained Windows application that synchronizes **3D Tacview flight telemetry**, **multi-channel SimpleRadio Standalone (SRS) radio communications**, **live DVR time-shift**, and **RF spectrum & dogfight analytics** in one unified workspace—without requiring any server-side recording mods.
 
-[![Release Version](https://img.shields.io/badge/Version-v1.0.4-0284C7)](#direct-downloads--checksum-verification)
+[![Release Version](https://img.shields.io/badge/Version-v1.0.5-0284C7)](#direct-downloads--checksum-verification)
 [![Distribution Channel](https://img.shields.io/badge/Channel-beta-22C55E)](#joining-the-beta-team)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A)](#system-requirements)
 [![User Wiki](https://img.shields.io/badge/Docs-User%20Wiki-38BDF8)](https://github.com/shalevohad/aerodebrief-releases/wiki)
@@ -14,7 +14,7 @@
 
 ## What AeroDebrief Does
 
-- **3D Tacview Battlefield & Tactical Vectors:** Replay `.acmi`, `.zip.acmi`, and `.aerodebrief.zip` sorties—or stream live Tacview telemetry—over 3D terrain relief with 6-DOF aircraft attitude, `Free Orbit` / `Follow Unit` / `Cockpit` / `Dogfight` cameras, **Heading**, **Velocity**, and **Pilot Line-of-Sight (LOS)** vectors (`1` / `2` / `5` min), **Altitude History** curtains, **90° G-force lift vectors**, NATO ground/SAM threat domes, a **Primary vs Secondary** target engagement HUD, and one-click **`Sync Tacview`** bidirectional pairing with Tacview Desktop (auto-provisioned directly from the single `AeroDebrief.exe` with no separate add-on installer).
+- **2D Military Radar Scope & 3D DTM Tacview Engine:** Replay `.acmi`, `.zip.acmi`, and `.aerodebrief.zip` sorties—or stream live Tacview telemetry—in a default **2D Flat North-Up Military Radar Scope** (`Radar Block` / `Tactical Full` / `Minimal` labels, `Label Declutter`, `Ghost Tail`, `Lead Vector`) or theme-adaptive **3D DTM Terrain & Independent Elevation Contours** with `Free Orbit` / `Follow Unit` / `Cockpit (F5)` / `Dogfight` (`Swap Pri/Sec` `X`) cameras, a **2D/3D Tactical BRAA / Slant-Range Ruler**, **`Shift` Laser Pointer & Attention Ping**, **Heading** / **Velocity** / **Pilot LOS** vectors, **Altitude History** curtains, **90° G-vectors**, NATO SAM domes, a **Primary vs Secondary** engagement HUD, and one-click **`Sync Tacview`** bidirectional pairing with native Tacview Desktop (including green **`ON-AIR <freq> MHz`** aircraft beacons and an interactive **`AERODEBRIEF RADIO`** `LIVE`/`MUTE` HUD auto-provisioned directly from the single `AeroDebrief.exe`).
 - **Multi-Channel SRS Audio Studio & DVR:** Capture and replay every radio frequency and multi-crew aircraft intercom simultaneously. Pin priority networks, auto-pin primary coalition control channels, solo or mute individual frequencies/pilots/seats, inspect stepped-on transmissions (`Clash Radar`), and scrub a color-coded multi-peak DVR waveform with live spectral analysis.
 - **Multi-Server Live Recording & Scheduled Sorties:** Supervise up to **8** live DCS/SRS servers at once from the Windows System Tray. Time-shift live missions with DVR rewind while recording continues in the background, or schedule automated squadron mission recordings in advance.
 - **Built-In Radio Recording Privacy:** Automatically honors each pilot's SRS recording-consent preference (`AllowRecord`), applying real-time voice masking and displaying clear `NO-REC` / `MASKED` indicators whenever a participant opts out of voice recording.
@@ -103,13 +103,13 @@ Explore the complete operational documentation in the **[AeroDebrief User Wiki](
 
 1. **[Wiki Home & Operational Overview](https://github.com/shalevohad/aerodebrief-releases/wiki/Home)** — How the System Tray Daemon, Connect Hub, and Debrief Studio fit together for pilots and instructors.
 2. **[Installation & Beta Program Enrollment](https://github.com/shalevohad/aerodebrief-releases/wiki/Installation-and-Beta-Program-Enrollment)** — Step-by-step setup, app-initiated Beta enrollment, workstation approval states, and switching Release/Beta channels.
-3. **[Live SRS & Tacview Recording](https://github.com/shalevohad/aerodebrief-releases/wiki/Live-SRS-and-Tacview-Recording)** — Connecting via Server Browser or Direct IP, multi-server recording, live DVR rewind, and `Stop & Save` archiving.
+3. **[Live SRS & Tacview Recording](https://github.com/shalevohad/aerodebrief-releases/wiki/Live-SRS-and-Tacview-Recording)** — Connecting via Server Browser or Direct IP, multi-server recording, live DVR rewind, `Stop & Save` archiving, and illustrated Native Desktop Tacview Live Radio HUD sync.
 4. **[Scheduled Recordings](https://github.com/shalevohad/aerodebrief-releases/wiki/Scheduled-Recordings)** — Automating squadron mission recordings with start/end windows in Connect Hub.
-5. **[3D Tacview Debrief & Tactical Vectors](https://github.com/shalevohad/aerodebrief-releases/wiki/3D-Tacview-Debrief-and-Tactical-Vectors)** — Loading missions, 3D cameras, Heading/Velocity/Pilot LOS vectors, Altitude History curtains, SAM domes, and Dogfight HUD.
+5. **[3D Tacview Debrief & Tactical Vectors](https://github.com/shalevohad/aerodebrief-releases/wiki/3D-Tacview-Debrief-and-Tactical-Vectors)** — Illustrated guide to the 2D Military Radar Scope, 3D DTM Terrain & Elevation Contours, 2D/3D Tactical BRAA/Slant-Range Ruler, `Shift` Laser Pointer, cameras, vectors, curtains, SAM domes, and Dogfight HUD.
 6. **[Audio Studio & Radio Consent](https://github.com/shalevohad/aerodebrief-releases/wiki/Audio-Studio-and-Radio-Consent)** — Pinned Mix, auto-pinned control channels, `Mute All` & `SOLO`, Active Now vs History roster, DVR waveforms, and `NO-REC / MASKED` privacy protection.
 7. **[Auto-Updates & Troubleshooting](https://github.com/shalevohad/aerodebrief-releases/wiki/Auto-Updates-and-Troubleshooting)** — Managing updates, `%APPDATA%\AeroDebrief` logs and archive folders, port/firewall tips, and FAQ.
 8. **[Questions & Answers (Q&A)](https://github.com/shalevohad/aerodebrief-releases/wiki/Questions-and-Answers)** — Common questions about Beta enrollment, multi-user SRS & Tacview connections, voice privacy masking, archive sharing, and support.
 
 ---
 
-*AeroDebrief `v1.0.4` (`beta`) — Last updated `2026-11-29T13:01:10Z`.*
+*AeroDebrief `v1.0.5` (`beta`) — Last updated `2026-12-02T10:54:40Z`.*
