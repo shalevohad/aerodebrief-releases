@@ -1,10 +1,10 @@
 # AeroDebrief — Unified DCS World Tactical Flight & Radio Debriefing
 
-> **Applicable Release:** `v1.0.6` (`beta` channel) • **Updated:** `2026-12-02T21:10:16Z`
+> **Applicable Release:** `v1.0.7` (`beta` channel) • **Updated:** `2026-12-03T17:54:03Z`
 
 **AeroDebrief** is an all-in-one tactical post-flight and live debriefing suite built for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and virtual squadrons. It runs as a self-contained Windows application that synchronizes **3D Tacview flight telemetry**, **multi-channel SimpleRadio Standalone (SRS) radio communications**, **live DVR time-shift**, and **RF spectrum & dogfight analytics** in one unified workspace—without requiring any server-side recording mods.
 
-[![Release Version](https://img.shields.io/badge/Version-v1.0.6-0284C7)](#direct-downloads--checksum-verification)
+[![Release Version](https://img.shields.io/badge/Version-v1.0.7-0284C7)](#direct-downloads--checksum-verification)
 [![Distribution Channel](https://img.shields.io/badge/Channel-beta-22C55E)](#joining-the-beta-team)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A)](#system-requirements)
 [![User Wiki](https://img.shields.io/badge/Docs-User%20Wiki-38BDF8)](https://github.com/shalevohad/aerodebrief-releases/wiki)
@@ -86,8 +86,8 @@ Early-access builds and live recording capabilities during the Beta program use 
 
 AeroDebrief checks your selected distribution channel (`releases` or `beta`) at startup and periodically in the background:
 
-- When a newer version is available, AeroDebrief notifies you directly from the **Windows System Tray** (so you can update immediately without opening a browser) as well as in the Web Dashboard (**`Update & Restart Now`** or **`Later`**).
-- Clicking **`Update & Restart Now`** streams the new `AeroDebrief.exe` over HTTPS with a live download progress bar, verifies its **SHA-256 checksum** before touching your installation, atomically replaces the executable, restarts AeroDebrief automatically, and confirms the newly running version on startup.
+- **Autonomous Silent Updates When Idle:** With **`Auto-Update When Idle`** enabled (available in the **Windows System Tray** checkmark menu and **Engine Settings**), AeroDebrief automatically downloads verified updates, validates the **SHA-256 checksum**, and applies the update with a silent background restart once the workstation is idle—never interrupting an active recording, archive save, scheduled sortie window, Whisper transcription, or open Debrief Studio session (deferring cleanly to **`Waiting for Idle`** until activity finishes).
+- **Manual Update Control:** You can also check or trigger updates anytime from the **Windows System Tray** or Web Dashboard (**`Update & Restart Now`** or **`Later`**), with live download progress, SHA-256 verification before touching your installation, and automatic version confirmation after restart.
 
 ---
 
@@ -112,4 +112,4 @@ Explore the complete operational documentation in the **[AeroDebrief User Wiki](
 
 ---
 
-*AeroDebrief `v1.0.6` (`beta`) — Last updated `2026-12-02T21:10:16Z`.*
+*AeroDebrief `v1.0.7` (`beta`) — Last updated `2026-12-03T17:54:03Z`.*

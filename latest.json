@@ -1,9 +1,9 @@
 {
-  "version": "v1.0.6",
+  "version": "v1.0.7",
   "channel": "beta",
-  "publishedAtUtc": "2026-12-02T21:10:16Z",
+  "publishedAtUtc": "2026-12-03T17:54:03Z",
   "fileName": "AeroDebrief.exe",
-  "sha256": "6fbfff1ba24aebe46e099c12e3ec32f32a1c0228958e9e708b051a15baf65bd9",
-  "sizeBytes": 183639817,
-  "downloadUrl": "https://github.com/shalevohad/aerodebrief-releases/releases/download/v1.0.6/AeroDebrief.exe"
+  "sha256": "fa6da4d3f138997071136510a7325265ae1b8e22c4746d6317e4e1d3d921e5c9",
+  "sizeBytes": 273070242,
+  "downloadUrl": "https://github.com/shalevohad/aerodebrief-releases/releases/download/v1.0.7/AeroDebrief.exe"
 }
