@@ -1,10 +1,10 @@
 # AeroDebrief — Unified DCS World Tactical Flight & Radio Debriefing
 
-> **Applicable Release:** `v1.1.3` (`beta` channel) • **Updated:** `2026-12-10T21:23:52Z`
+> **Applicable Release:** `v1.1.4` (`beta` channel) • **Updated:** `2026-12-11T15:28:06Z`
 
 **AeroDebrief** is an all-in-one tactical post-flight and live debriefing suite for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and virtual squadrons. It ships as a single self-contained Windows application that synchronizes **2D/3D Tacview flight telemetry**, **multi-channel SimpleRadio Standalone (SRS) radio comms**, **live DVR time-shift**, and **optional local offline AI**—with zero server-side mods required.
 
-[![Release Version](https://img.shields.io/badge/Version-v1.1.3-0284C7)](#direct-downloads--checksum-verification)
+[![Release Version](https://img.shields.io/badge/Version-v1.1.4-0284C7)](#direct-downloads--checksum-verification)
 [![Distribution Channel](https://img.shields.io/badge/Channel-beta-22C55E)](#joining-the-beta-team)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A)](#system-requirements)
 [![User Wiki](https://img.shields.io/badge/Docs-User%20Wiki-38BDF8)](https://github.com/shalevohad/aerodebrief-releases/wiki)
@@ -164,4 +164,4 @@ Explore the full operational documentation in the **[AeroDebrief User Wiki](http
 
 ---
 
-*AeroDebrief `v1.1.3` (`beta`) — Last updated `2026-12-10T21:23:52Z`.*
+*AeroDebrief `v1.1.4` (`beta`) — Last updated `2026-12-11T15:28:06Z`.*
