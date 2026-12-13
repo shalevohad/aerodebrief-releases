@@ -1,23 +1,23 @@
 {
-  "version": "v1.3.0",
+  "version": "v1.4.0",
   "channel": "beta",
-  "publishedAtUtc": "2026-12-13T18:03:05Z",
+  "publishedAtUtc": "2026-12-13T21:11:44Z",
   "fileName": "AeroDebrief.exe",
-  "sha256": "2fd1f4ea42f8dfacf133277f1d4bb5007ae9b1f2bd7fe5b50532e1249160f855",
-  "sizeBytes": 479622443,
-  "downloadUrl": "https://github.com/shalevohad/aerodebrief-releases/releases/download/v1.3.0/AeroDebrief.exe",
+  "sha256": "6b1f737f83e320040ac480b6a739914f05c89022e6fe574f4764e49106bc6e5d",
+  "sizeBytes": 479954219,
+  "downloadUrl": "https://github.com/shalevohad/aerodebrief-releases/releases/download/v1.4.0/AeroDebrief.exe",
   "squadronNode": {
     "winX64": {
       "fileName": "AeroDebrief-SquadronNode-win-x64.zip",
-      "sha256": "f613a9929fff3098683737a165f78ea94538f1d3c0f2b7b80cd81eac5df0cce4",
-      "sizeBytes": 60091071,
-      "downloadUrl": "https://github.com/shalevohad/aerodebrief-releases/releases/download/v1.3.0/AeroDebrief-SquadronNode-win-x64.zip"
+      "sha256": "77752185825138ef217fd046f07a8ac42bfbdf2920163ec71db9384dec026c40",
+      "sizeBytes": 60148165,
+      "downloadUrl": "https://github.com/shalevohad/aerodebrief-releases/releases/download/v1.4.0/AeroDebrief-SquadronNode-win-x64.zip"
     },
     "linuxX64": {
       "fileName": "AeroDebrief-SquadronNode-linux-x64.tar.gz",
-      "sha256": "9529a5779cb280d340abee2ec4f1135b31e3ef11cb6c6e5cf2f6df96fad0dfc2",
-      "sizeBytes": 45978111,
-      "downloadUrl": "https://github.com/shalevohad/aerodebrief-releases/releases/download/v1.3.0/AeroDebrief-SquadronNode-linux-x64.tar.gz"
+      "sha256": "4f6da9a897b689d15da05fd5487086e64c2f963ca46c6b43fcc6cfd3f62a7ca4",
+      "sizeBytes": 45992562,
+      "downloadUrl": "https://github.com/shalevohad/aerodebrief-releases/releases/download/v1.4.0/AeroDebrief-SquadronNode-linux-x64.tar.gz"
     }
   }
 }
