@@ -195,6 +195,30 @@ export function evaluateStage1Trust({ authorLogin = '', authorAssociation = '', 
   return { trusted: false, trustTier: 'public-unverified' };
 }
 
+export function extractReleaseIssueNumbersFromPr({ headRef = '', title = '', body = '' } = {}) {
+  const numbers = new Set();
+  const branchMatch = String(headRef || '').match(/^fix\/issue-(\d+)(?:-|$)/i);
+  if (branchMatch) {
+    const n = Number.parseInt(branchMatch[1], 10);
+    if (Number.isFinite(n) && n > 0) numbers.add(n);
+  }
+
+  const text = `${title || ''}\n${body || ''}`;
+  const refPatterns = [
+    /(?:shalevohad\/)?aerodebrief-releases#(\d+)\b/gi,
+    /https?:\/\/github\.com\/shalevohad\/aerodebrief-releases\/issues\/(\d+)\b/gi
+  ];
+  for (const re of refPatterns) {
+    let m;
+    while ((m = re.exec(text)) !== null) {
+      const n = Number.parseInt(m[1], 10);
+      if (Number.isFinite(n) && n > 0) numbers.add(n);
+    }
+  }
+
+  return [...numbers].sort((a, b) => a - b);
+}
+
 export function computeTriagePlan({ verdict, trust }) {
   const labelsToAdd = [];
 
@@ -216,6 +240,9 @@ export function computeTriagePlan({ verdict, trust }) {
       ].join('\n')
     };
   }
+
+  // Every triaged bug report (not skipped as enhancement/question/etc.) automatically receives `bug`
+  labelsToAdd.push('bug');
 
   if (verdict.decision === 'needs-info') {
     labelsToAdd.push('triage:needs-info');
