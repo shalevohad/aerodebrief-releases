@@ -1,0 +1,174 @@
+name: Lightweight Bug Triage (Stage 1)
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: "Issue number to triage manually"
+        required: true
+        type: number
+      force:
+        description: "Ignore existing triage:* skip labels"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  issues: write
+  models: read
+
+concurrency:
+  group: lightweight-bug-triage-${{ github.event.issue.number || inputs.issue_number }}
+  cancel-in-progress: false
+
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout triage logic
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github/scripts/triage-logic.mjs
+
+      - name: Run Stage 0 Filter + Stage 1 Lightweight GitHub Models Triage
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}
+          FORCE_TRIAGE: ${{ inputs.force || 'false' }}
+          TRUSTED_TRIAGE_AUTHORS: ${{ vars.TRUSTED_TRIAGE_AUTHORS }}
+          OWNER_LOGIN: shalevohad
+        run: |
+          node --input-type=module <<'EOF'
+          import {
+            MAX_COMPLETION_TOKENS,
+            buildTriageMessages,
+            computeTriagePlan,
+            detectPromptInjection,
+            evaluateStage1Trust,
+            parseModelTriageResponse,
+            shouldSkipDeterministically
+          } from './.github/scripts/triage-logic.mjs';
+
+          const token = process.env.GH_TOKEN;
+          const repo = process.env.GITHUB_REPOSITORY;
+          const issueNumber = Number.parseInt(process.env.ISSUE_NUMBER || '0', 10);
+          const forceTriage = String(process.env.FORCE_TRIAGE || 'false').toLowerCase() === 'true';
+          const trustedAuthorsCsv = process.env.TRUSTED_TRIAGE_AUTHORS || '';
+          const ownerLogin = process.env.OWNER_LOGIN || 'shalevohad';
+
+          if (!token || !repo || !Number.isFinite(issueNumber) || issueNumber <= 0) {
+            console.error('Missing required GH_TOKEN, GITHUB_REPOSITORY, or ISSUE_NUMBER.');
+            process.exit(1);
+          }
+
+          const ghHeaders = {
+            'Accept': 'application/vnd.github+json',
+            'Authorization': `Bearer ${token}`,
+            'X-GitHub-Api-Version': '2022-11-28',
+            'User-Agent': 'AeroDebrief-Lightweight-Triage/1.0'
+          };
+
+          const issueResp = await fetch(`https://api.github.com/repos/${repo}/issues/${issueNumber}`, {
+            headers: ghHeaders
+          });
+          if (!issueResp.ok) {
+            console.error(`Failed to fetch issue #${issueNumber}: HTTP ${issueResp.status}`);
+            process.exit(1);
+          }
+          const issue = await issueResp.json();
+          if (issue.pull_request) {
+            console.log(`#${issueNumber} is a pull request; skipping.`);
+            process.exit(0);
+          }
+
+          // Stage 0: Deterministic skip (0 tokens)
+          if (!forceTriage) {
+            const skipCheck = shouldSkipDeterministically(issue.labels || []);
+            if (skipCheck.skip) {
+              console.log(`Stage 0 deterministic skip for #${issueNumber} (label: ${skipCheck.reason}).`);
+              process.exit(0);
+            }
+          }
+
+          const deterministicInjection = detectPromptInjection(issue.title || '', issue.body || '');
+
+          // Stage 1: Lightweight GitHub Models API call (hard max_tokens=450, 1-shot)
+          const messages = buildTriageMessages(issue.title || '', issue.body || '');
+          const candidateModels = ['openai/gpt-4.1-mini', 'openai/gpt-4o-mini'];
+          let rawModelText = '';
+
+          for (const model of candidateModels) {
+            try {
+              const aiResp = await fetch('https://models.github.ai/inference/chat/completions', {
+                method: 'POST',
+                headers: {
+                  'Authorization': `Bearer ${token}`,
+                  'Content-Type': 'application/json',
+                  'Accept': 'application/json'
+                },
+                body: JSON.stringify({
+                  model,
+                  messages,
+                  temperature: 0.1,
+                  max_tokens: MAX_COMPLETION_TOKENS,
+                  response_format: { type: 'json_object' }
+                })
+              });
+
+              if (aiResp.ok) {
+                const aiJson = await aiResp.json();
+                rawModelText = aiJson?.choices?.[0]?.message?.content || '';
+                if (rawModelText) {
+                  console.log(`Stage 1 triage completed via ${model}.`);
+                  break;
+                }
+              } else {
+                console.warn(`Model ${model} returned HTTP ${aiResp.status}; trying fallback or bailing out.`);
+              }
+            } catch (err) {
+              console.warn(`Model ${model} request error (${err?.message || err}); trying fallback or bailing out.`);
+            }
+          }
+
+          // If both models fail or return complex/malformed output, parseModelTriageResponse bails out cleanly
+          const verdict = parseModelTriageResponse(rawModelText, deterministicInjection);
+          const trust = evaluateStage1Trust({
+            authorLogin: issue.user?.login || '',
+            authorAssociation: issue.author_association || '',
+            trustedAuthorsCsv,
+            ownerLogin,
+            promptInjectionSuspected: verdict.promptInjectionSuspected
+          });
+
+          const plan = computeTriagePlan({ verdict, trust });
+
+          if (plan.labelsToAdd.length > 0) {
+            const labelResp = await fetch(`https://api.github.com/repos/${repo}/issues/${issueNumber}/labels`, {
+              method: 'POST',
+              headers: { ...ghHeaders, 'Content-Type': 'application/json' },
+              body: JSON.stringify({ labels: plan.labelsToAdd })
+            });
+            if (!labelResp.ok) {
+              console.error(`Failed to apply labels to #${issueNumber}: HTTP ${labelResp.status}`);
+              process.exit(1);
+            }
+          }
+
+          const commentResp = await fetch(`https://api.github.com/repos/${repo}/issues/${issueNumber}/comments`, {
+            method: 'POST',
+            headers: { ...ghHeaders, 'Content-Type': 'application/json' },
+            body: JSON.stringify({ body: plan.commentBody })
+          });
+          if (!commentResp.ok) {
+            console.error(`Failed to post triage comment on #${issueNumber}: HTTP ${commentResp.status}`);
+            process.exit(1);
+          }
+
+          console.log(`Stage 1 finished for #${issueNumber}: decision=${verdict.decision}, complexity=${verdict.complexity}, trust=${trust.trustTier}, labels=[${plan.labelsToAdd.join(', ')}]`);
+          EOF
