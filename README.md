@@ -1,10 +1,10 @@
 # AeroDebrief — Unified DCS World Tactical Flight & Radio Debriefing
 
-> **Applicable Release:** `v1.4.2` (`releases` channel) • **Updated:** `2026-12-15T05:45:46Z`
+> **Applicable Release:** `v1.4.3` (`releases` channel) • **Updated:** `2026-12-15T16:50:50Z`
 
 **AeroDebrief** is an all-in-one tactical post-flight and live debriefing suite for **DCS World** pilots, flight leads, tactical controllers (AWACS / GCI / ATC / JTAC), and virtual squadrons. It ships as a single self-contained Windows application that synchronizes **2D/3D Tacview flight telemetry**, **multi-channel SimpleRadio Standalone (SRS) radio comms**, **live DVR time-shift**, and **optional local offline AI**—with zero server-side mods required.
 
-[![Release Version](https://img.shields.io/badge/Version-v1.4.2-0284C7)](#direct-downloads--checksum-verification)
+[![Release Version](https://img.shields.io/badge/Version-v1.4.3-0284C7)](#direct-downloads--checksum-verification)
 [![Distribution Channel](https://img.shields.io/badge/Channel-releases-22C55E)](#joining-the-beta-team)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A)](#system-requirements)
 [![User Wiki](https://img.shields.io/badge/Docs-User%20Wiki-38BDF8)](https://github.com/shalevohad/aerodebrief-releases/wiki)
@@ -12,7 +12,7 @@
 [![Discord Community](https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white)](https://discord.gg/r4muumhX6)
 [![Buy Me a Coffee](https://img.shields.io/badge/Support-Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=000000)](https://buymeacoffee.com/shalevohad)
 
-**Quick Navigation:** [Key Capabilities](#what-aerodebrief-does) • [Local AI & Hardware](#local-ai-features--hardware-requirements-whisper--tactical-reasoning-llm) • [System Requirements](#system-requirements) • [Downloads](#direct-downloads--checksum-verification) • [Quick Start](#installation--quick-start) • [Closed Beta](#joining-the-beta-team) • [Roadmap](https://github.com/shalevohad/aerodebrief-releases/wiki/Roadmap) • [User Wiki](#end-to-end-user-wiki-guides)
+**Quick Navigation:** [Key Capabilities](#what-aerodebrief-does) • [Local AI & Hardware](#local-ai-features--hardware-requirements-whisper--tactical-reasoning-llm) • [System Requirements](#system-requirements) • [Downloads](#direct-downloads--checksum-verification) • [Quick Start](#installation--quick-start) • [Closed Beta](#joining-the-beta-team) • [Roadmap](https://github.com/shalevohad/aerodebrief-releases/wiki/Roadmap) • [User Wiki](#end-to-end-user-wiki-guides) • [Terms of Service](https://github.com/shalevohad/aerodebrief-releases/wiki/Terms-of-Service) • [Privacy Policy](https://github.com/shalevohad/aerodebrief-releases/wiki/Privacy-Policy)
 
 ---
 
@@ -161,7 +161,9 @@ Explore the full operational documentation in the **[AeroDebrief User Wiki](http
 7. **[Auto-Updates & Troubleshooting](https://github.com/shalevohad/aerodebrief-releases/wiki/Auto-Updates-and-Troubleshooting)** — Idle auto-updates, `%APPDATA%\AeroDebrief` folders, local HTTPS trust, and FAQ.
 8. **[Questions & Answers (Q&A)](https://github.com/shalevohad/aerodebrief-releases/wiki/Questions-and-Answers)** — Common questions about Beta enrollment, local AI hardware, multi-user connections, privacy masking, and archive sharing.
 9. **[Product Roadmap (`v1.1` → `v2.2`)](https://github.com/shalevohad/aerodebrief-releases/wiki/Roadmap)** — Upcoming milestones (`v1.1` P2P Swarm Collab, `v1.2` `SquadronNode` & Native ACMI 2.2 Superset, `v2.0 GA` Licensing & Logbooks, `v2.1`–`v2.2` Live DVR & Falcon BMS).
+10. **[Terms of Service](https://github.com/shalevohad/aerodebrief-releases/wiki/Terms-of-Service)** — Usage terms, license scope, acceptable use, non-affiliation disclaimer, and `"AS IS"` simulation-only notice ([Markdown mirror](TERMS_OF_SERVICE.md)).
+11. **[Privacy Policy](https://github.com/shalevohad/aerodebrief-releases/wiki/Privacy-Policy)** — Local-first data architecture, Discord OAuth2 & Bot data processing, SRS `Allow Record` consent protection, and 3-step self-service deauthorization & deletion ([Markdown mirror](PRIVACY_POLICY.md)).
 
 ---
 
-*AeroDebrief `v1.4.2` (`releases`) — Last updated `2026-12-15T05:45:46Z`.*
+*AeroDebrief `v1.4.3` (`releases`) — Last updated `2026-12-15T16:50:50Z`.*
