@@ -50,6 +50,8 @@ AeroDebrief software, branding, visual design, documentation, and compiled packa
 
 AeroDebrief incorporates permissive open-source software libraries, dual-licensed components under explicit MIT License election (`jszip`), redistributable platform runtimes, and curated Creative Commons (`CC0 1.0` and `CC BY 4.0`) 3D tactical models whose original authors, licenses, and modification notices are credited in `THIRD_PARTY_NOTICES.md` in accordance with their respective license terms.
 
+Optional third-party local AI runtimes (including **Strata**) and open-weight machine-learning models (including **`whisper.cpp`**, **`ivrit.ai`**, **BAAI BGE**, **Qwen**, and **Prism ML Bonsai**) downloaded during optional first-launch setup or on demand are independent third-party works not bundled with AeroDebrief. They are downloaded directly to your workstation from their upstream repositories and remain governed by their respective permissive `MIT` or `Apache-2.0` licenses and copyright notices credited in `THIRD_PARTY_NOTICES.md`.
+
 ---
 
 ## 6. Non-Affiliation Disclaimer
@@ -60,7 +62,7 @@ AeroDebrief incorporates permissive open-source software libraries, dual-license
 - **Raia Software Inc.** (*Tacview*); or
 - **Discord Inc.** (*Discord*).
 
-All product names, logos, aircraft designations, and trademarks referenced in the software or documentation are the property of their respective owners and are used strictly for descriptive interoperability and identification purposes.
+All product names, logos, aircraft designations, and trademarks referenced in the software or documentation are the property of their respective owners and are used strictly for descriptive interoperability and identification purposes. Independent third-party local AI runtime and open-weight model authors (including Strata, Hugging Face, Alibaba Cloud / Qwen, Prism ML, BAAI, OpenAI / `whisper.cpp`, and `ivrit.ai`) are likewise independent third parties not affiliated with, endorsed by, or sponsoring AeroDebrief.
 
 ---
 

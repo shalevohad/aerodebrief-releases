@@ -108,7 +108,20 @@ AeroDebrief bundles compact, untextured binary glTF 2.0 (`.glb`) 3D tactical air
 
 ---
 
-## 6. Standard Open-Source License Reference Links
+## 6. Optional On-Demand Local AI Runtimes & Open-Weight Models (User-Downloaded — Not Bundled)
+
+The following optional third-party local AI runtimes and permissive open-weight models are **not bundled** inside AeroDebrief binaries or installers. When enabled or selected during hardware-tier first-launch or on-demand local AI setup, they are downloaded directly to the user's local workstation (`%APPDATA%\AeroDebrief` or `%LOCALAPPDATA%\AeroDebrief\tools\strata`) from their upstream repositories under their respective permissive licenses:
+
+- **Strata (`Niko1221/Strata`)** — **License:** [MIT](https://spdx.org/licenses/MIT.html) · **Attribution:** Copyright (c) 2026 Niko1221 and the Strata contributors · **Upstream:** <https://github.com/Niko1221/Strata>
+- **`BAAI/bge-small-en-v1.5`** — **License:** [MIT](https://spdx.org/licenses/MIT.html) · **Attribution:** Copyright (c) Beijing Academy of Artificial Intelligence (BAAI) · **Upstream:** <https://huggingface.co/BAAI/bge-small-en-v1.5>
+- **OpenAI Whisper / `ggerganov/whisper.cpp`** — **License:** [MIT](https://spdx.org/licenses/MIT.html) · **Attribution:** Copyright (c) OpenAI; Copyright (c) Georgi Gerganov and `whisper.cpp` contributors · **Upstream:** <https://github.com/ggml-org/whisper.cpp>
+- **`ivrit-ai/whisper-large-v3-turbo-ggml`** — **License:** [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) · **Attribution:** Copyright (c) ivrit.ai contributors · **Upstream:** <https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ggml>
+- **Qwen (`Qwen3-4B`, `Qwen3-8B`, `Qwen4-35B-A3B`)** — **License:** [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) · **Attribution:** Copyright Alibaba Cloud; quantizations by `bartowski` and `strata-engine` · **Upstream:** <https://huggingface.co/Qwen>, <https://huggingface.co/bartowski>, <https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata>
+- **`prism-ml/Ternary-Bonsai-2.5-27B-GGUF`** — **License:** [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) · **Required `NOTICE.txt` Attribution:** *"Created using Bonsai by Prism ML — Copyright (c) 2026 Prism ML, Inc.; built from Qwen3.8-27B, Copyright (c) 2026 Alibaba Cloud"* · **Upstream:** <https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF>
+
+---
+
+## 7. Standard Open-Source License Reference Links
 
 - **MIT License (`MIT`):** <https://spdx.org/licenses/MIT.html>
 - **BSD 3-Clause "New" or "Revised" License (`BSD-3-Clause`):** <https://spdx.org/licenses/BSD-3-Clause.html>

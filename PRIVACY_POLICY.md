@@ -51,8 +51,8 @@ When you authenticate with Discord OAuth2 or interact with the official AeroDebr
 AeroDebrief is architected around a **local-first** model so your flight sorties and squadron communications remain under your control on your own hardware:
 
 1. **Local Flight Telemetry, Radio Audio & Offline AI (`%APPDATA%\AeroDebrief`):**
-   - Flight `.acmi` / `.zip.acmi` / `.aerodebrief.zip` telemetry archives, DCS-SimpleRadioStandalone (DCS-SRS) audio recordings, local SQLite mission catalogs, optional offline Whisper speech transcripts, and optional offline local LLM tactical debrief summaries are stored locally on your workstation (or your squadron's self-hosted SquadronNode server).
-   - Both local AI engines (Whisper Speech AI and Tactical Reasoning LLM) are **disabled by default** and run **100% offline** on your machine without sending audio or telemetry to external cloud AI APIs.
+   - Flight `.acmi` / `.zip.acmi` / `.aerodebrief.zip` telemetry archives, DCS-SimpleRadioStandalone (DCS-SRS) audio recordings, local SQLite mission catalogs, optional offline Whisper speech transcripts, and optional offline local LLM tactical debrief summaries are stored locally on your workstation (or your squadron's self-hosted SquadronNode server), with optional local AI runtime tools stored in `%LOCALAPPDATA%\AeroDebrief\tools\strata`.
+   - Optional hardware-tier first-launch and on-demand local AI setup can download verified open-weight models and local runtime tools tailored to your workstation's GPU VRAM, host RAM, and free disk space. Setup is transparent, non-blocking, immediately pauseable, cancelable, or permanently opt-outable (`Pause`, `Resume`, `Cancel`, `Skip & Don't Ask Again`), automatically pauses during active DCS World flights (Zero-AI Flight Mode), and runs **100% local offline inference** on your machine with **zero cloud uploads** of audio, transcripts, flight telemetry, or Discord data.
 2. **Fail-Closed DCS-SRS `Allow Record` Privacy Enforcement:**
    - AeroDebrief automatically inspects every pilot's DCS-SRS `Allow Record` consent flag in real time. When a pilot opts out of recording in DCS-SRS, AeroDebrief enforces fail-closed `NO-REC` / `MASKED` voice redaction across recorded audio, waveforms, subtitles, and local Speech AI.
 3. **Local Credential Protection (Windows DPAPI):**
@@ -70,6 +70,7 @@ AeroDebrief shares data only with the essential infrastructure providers require
 - **Cloudflare, Inc. (Workers, D1 & R2):** Hosts the AeroDebrief Beta Licensing Portal, OAuth2 session verification, P2P WebRTC room signaling (ephemeral SDP/ICE relay without recording media), and encrypted tactical doctrine package delivery.
 - **GitHub, Inc.:** Hosts public release binaries (`shalevohad/aerodebrief-releases`), public documentation Wiki pages, and user-submitted bug reports / feature requests.
 - **Discord Inc.:** Used for Discord OAuth2 authentication, guild/role verification, and official AeroDebrief Discord server bot interactions when initiated or authorized by you.
+- **Hugging Face (`huggingface.co` / `*.hf.co`) & GitHub Releases (`github.com/Niko1221/Strata`):** Used solely for direct HTTPS downloads of optional open-weight local AI models and the optional local Strata runtime to your workstation during first-launch or on-demand local AI setup. These hosts receive standard HTTPS request metadata only (such as IP address, requested file path, and HTTP range/user-agent headers) and never receive flight telemetry, radio audio, transcripts, or Discord data.
 
 ---
 
