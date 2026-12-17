@@ -121,7 +121,15 @@ The following optional third-party local AI runtimes and permissive open-weight 
 
 ---
 
-## 7. Standard Open-Source License Reference Links
+## 7. Public-Domain Scientific Reference Datasets
+
+AeroDebrief incorporates the following public-domain scientific reference coefficients evaluated exclusively by clean-room first-party code:
+
+- **World Magnetic Model (`WMM2025`)** — Spherical Harmonic Gauss Coefficients (`N = 12`, Main Field & Secular Variation) · **Epoch:** `2025.0` (Valid `2025.0–2030.0`, released `2024-11-13`) · **Legal Status:** U.S. Government Public Domain (`17 U.S.C. § 105`) / Uncopyrightable Empirical Scientific Reference Data · **Source / Attribution:** Joint product of U.S. National Geospatial-Intelligence Agency (NGA) and UK Defence Geographic Centre (DGC), developed by NOAA/NCEI and British Geological Survey (BGS) (Chulliat et al., 2024). Evaluated via clean-room first-party code; no government or agency endorsement is implied; simulation & debriefing use only (not certified for real-world aviation navigation) · **Upstream:** <https://www.ncei.noaa.gov/products/world-magnetic-model>
+
+---
+
+## 8. Standard Open-Source License Reference Links
 
 - **MIT License (`MIT`):** <https://spdx.org/licenses/MIT.html>
 - **BSD 3-Clause "New" or "Revised" License (`BSD-3-Clause`):** <https://spdx.org/licenses/BSD-3-Clause.html>
