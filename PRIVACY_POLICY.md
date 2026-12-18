@@ -1,7 +1,7 @@
 # AeroDebrief Privacy Policy
 
 **Effective Date:** December 15, 2026  
-**Last Updated:** December 15, 2026
+**Last Updated:** December 18, 2026
 
 This Privacy Policy explains what information **AeroDebrief** processes, why it is processed, where it is stored, and how you can revoke access or request complete deletion of your data.
 
@@ -42,7 +42,8 @@ When you authenticate with Discord OAuth2 or interact with the official AeroDebr
 - AeroDebrief **never** reads, logs, or indexes chat messages in unconfigured channels outside designated support forums (`#bug-reports` and `#feature-requests`) and explicit slash-command interactions.
 - AeroDebrief **never** collects or stores payment card, banking, or PCI data (optional community contributions are processed externally by Buy Me a Coffee under their own privacy policy).
 - AeroDebrief **never** sells, rents, brokers, or trades personal data or Discord data to third parties or advertisers.
-- AeroDebrief **never** uses your Discord data, flight telemetry, or radio recordings to train external, shared, or commercial AI/ML models.
+- AeroDebrief **never** uses your Discord data, raw flight telemetry/ACMI files, coordinates, callsigns, or radio recordings to train external, shared, or commercial AI/ML models.
+- **Optional Anonymized False-Positive Detector Feedback (*"Improve AeroDebrief performance"*):** Disclosed during first-run Onboarding and toggleable at any time in **Settings -> Tactical AI**. Only when this setting is enabled and an internet connection is available, explicitly marking a detected debrief event or AI finding as a **False Positive** uploads a strictly anonymized, zero-PII relative kinematic feature vector (relative 3D/horizontal/vertical separation, closure rate, 1,000 ft altitude band, generic airframe class, event kind, and closed-set reason code — with **zero** callsigns, usernames, coordinates, mission names, audio, or transcripts) to AeroDebrief's Cloudflare D1 telemetry endpoint solely to calibrate and improve AeroDebrief's deterministic detector accuracy. Disabling this setting immediately stops all cloud uploads while preserving full local False-Positive marking.
 
 ---
 
@@ -67,7 +68,7 @@ AeroDebrief is architected around a **local-first** model so your flight sorties
 ## 4. Data Sharing & Infrastructure Subprocessors
 
 AeroDebrief shares data only with the essential infrastructure providers required to operate the service:
-- **Cloudflare, Inc. (Workers, D1 & R2):** Hosts the AeroDebrief Beta Licensing Portal, OAuth2 session verification, P2P WebRTC room signaling (ephemeral SDP/ICE relay without recording media), and encrypted tactical doctrine package delivery.
+- **Cloudflare, Inc. (Workers, D1 & R2):** Hosts the AeroDebrief Beta Licensing Portal, OAuth2 session verification, P2P WebRTC room signaling (ephemeral SDP/ICE relay without recording media), encrypted tactical doctrine package delivery, and optional anonymized false-positive detector telemetry (only when *"Improve AeroDebrief performance"* is enabled).
 - **GitHub, Inc.:** Hosts public release binaries (`shalevohad/aerodebrief-releases`), public documentation Wiki pages, and user-submitted bug reports / feature requests.
 - **Discord Inc.:** Used for Discord OAuth2 authentication, guild/role verification, and official AeroDebrief Discord server bot interactions when initiated or authorized by you.
 - **Hugging Face (`huggingface.co` / `*.hf.co`) & GitHub Releases (`github.com/Niko1221/Strata`):** Used solely for direct HTTPS downloads of optional open-weight local AI models and the optional local Strata runtime to your workstation during first-launch or on-demand local AI setup. These hosts receive standard HTTPS request metadata only (such as IP address, requested file path, and HTTP range/user-agent headers) and never receive flight telemetry, radio audio, transcripts, or Discord data.
