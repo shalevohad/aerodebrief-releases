@@ -8,7 +8,7 @@ AeroDebrief incorporates permissive open-source software components, native runt
 
 ## 1. Commercial Software & Dual-License Election Notice
 
-- **Zero Copyleft Runtime Policy:** AeroDebrief redistributes strictly permissive open-source libraries (`MIT`, `BSD-3-Clause`, `ISC`, `Apache-2.0 WITH LLVM-exception`), Microsoft redistributable runtime components (`WebView2`), and Creative Commons (`CC0-1.0` / `CC-BY-4.0`) 3D tactical meshes. Video H.264 encoding and CMAF fragmented MP4 muxing execute natively via the Windows Media Foundation operating-system platform (`mfplat.dll`).
+- **Zero Copyleft Runtime Policy:** AeroDebrief redistributes strictly permissive open-source libraries (`MIT`, `BSD-3-Clause`, `ISC`, `Apache-2.0`, `Apache-2.0 WITH LLVM-exception`), Microsoft redistributable runtime components (`WebView2`), and Creative Commons (`CC0-1.0` / `CC-BY-4.0`) 3D tactical meshes. Video encoding (Windows Media Foundation H.264 and royalty-free hardware AV1) and CMAF fragmented MP4 muxing execute natively via the Windows Media Foundation operating-system platform (`mfplat.dll`).
 - **Explicit MIT License Election for `jszip`:** The `jszip` library (`v3.10.2`, Copyright (c) Stuart Knightley, David Duponchel, Franz Buchinger, Antonio Afonso) is dual-licensed by its authors under `(MIT OR GPL-3.0-or-later)`. **AeroDebrief explicitly elects to license, use, and redistribute `jszip` exclusively under the terms of the MIT License.**
 
 ---
@@ -21,6 +21,7 @@ AeroDebrief incorporates permissive open-source software components, native runt
 | `LLVM OpenMP Runtime (libomp)` | [Apache-2.0 WITH LLVM-exception](https://spdx.org/licenses/LLVM-exception.html) | Copyright (c) The LLVM Project Contributors | <https://llvm.org/> |
 | `Microsoft.ML.OnnxRuntime` (Native CPU/DirectML Inference) | [MIT](https://spdx.org/licenses/MIT.html) | Copyright (c) Microsoft Corporation | <https://onnxruntime.ai/> |
 | `Whisper.net` / `whisper.cpp` (Local Speech-to-Text Runtime) | [MIT](https://spdx.org/licenses/MIT.html) | Copyright (c) Sandro Hanea; Copyright (c) Georgi Gerganov and contributors | <https://github.com/ggml-org/whisper.cpp> |
+| `Khronos OpenXR-SDK` (`v1.1.43`, Headers-Only — `third_party/openxr/`) | [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) | Copyright (c) 2017-2024 The Khronos Group Inc. | <https://github.com/KhronosGroup/OpenXR-SDK> |
 | `Microsoft.Web.WebView2` (Desktop Web Runtime Loader) | Microsoft WebView2 Fixed/Evergreen Redistribution License | Copyright (c) Microsoft Corporation. All rights reserved. | <https://learn.microsoft.com/microsoft-edge/webview2/> |
 
 ---
