@@ -1,7 +1,7 @@
 # AeroDebrief Commercial End-User License Agreement (EULA)
 
 **Effective Date:** December 15, 2026  
-**Last Updated:** December 15, 2026  
+**Last Updated:** December 21, 2026  
 **Copyright:** Copyright (c) 2026 Ohad Shalev / AeroDebrief. All Rights Reserved.
 
 IMPORTANT — READ CAREFULLY: This Commercial End-User License Agreement ("EULA") is a binding legal agreement between you (either an individual pilot or a single virtual squadron / legal entity, "Licensee") and **Ohad Shalev / AeroDebrief** ("Licensor") governing your download, installation, activation, evaluation, and use of the **AeroDebrief** desktop debriefing application, **SquadronNode** server package, tactical AI debriefing modules, and accompanying documentation (collectively, the "Software").
@@ -42,7 +42,7 @@ Licensee shall **not**, and shall not permit or assist any third party to:
 
 ## 4. Open-Source Software & Third-Party Asset Notices
 
-The Software incorporates permissive open-source software components (including libraries licensed under `MIT`, `BSD-3-Clause`, `ISC`, and `Apache-2.0 WITH LLVM-exception`), dual-licensed components for which Licensor has explicitly elected the **MIT License** (`jszip`), Microsoft redistributable runtime components (`WebView2`), and Creative Commons (`CC0-1.0` and `CC-BY-4.0`) 3D tactical models.
+The Software incorporates permissive open-source software components (including libraries licensed under `MIT`, `BSD-3-Clause`, `ISC`, `Apache-2.0`, and `Apache-2.0 WITH LLVM-exception`), dual-licensed components for which Licensor has explicitly elected the **MIT License** (`jszip`), Microsoft redistributable runtime components (`WebView2`), and Creative Commons (`CC0-1.0` and `CC-BY-4.0`) 3D tactical models.
 
 Required copyright notices, license links, dual-license elections, and Creative Commons Section 3(a)(1)(B) modification disclosures are provided in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) (distributed alongside the Software and viewable inside the AeroDebrief Web Dashboard under **Legal & Policies -> Third-Party Notices**). Nothing in this EULA restricts rights granted by the applicable open-source or Creative Commons licenses with respect to those third-party components themselves.
 
@@ -53,8 +53,10 @@ Required copyright notices, license links, dual-license elections, and Creative 
 **AeroDebrief** is an independent third-party flight-simulation debriefing product and is **not affiliated with, endorsed by, sponsored by, or approved by**:
 - **Eagle Dynamics SA** or **The Fighter Collection** (*DCS World*);
 - **Ciribob** (*DCS-SimpleRadioStandalone / DCS-SRS*);
-- **Raia Software Inc.** (*Tacview*); or
-- **Discord Inc.** (*Discord*).
+- **Raia Software Inc.** (*Tacview*);
+- **Discord Inc.** (*Discord*);
+- **The Khronos Group Inc.** (*OpenXR*); or
+- **Aircraft and defense manufacturers or independent third-party DCS World module developers**.
 
 All third-party trademarks, aircraft designations, and product names remain the property of their respective owners and are referenced strictly for descriptive interoperability.
 
