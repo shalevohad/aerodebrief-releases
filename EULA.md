@@ -54,6 +54,7 @@ Required copyright notices, license links, dual-license elections, and Creative 
 - **Eagle Dynamics SA** or **The Fighter Collection** (*DCS World*);
 - **Ciribob** (*DCS-SimpleRadioStandalone / DCS-SRS*);
 - **Raia Software Inc.** (*Tacview*);
+- **DCS Olympus contributors** (*DCS Olympus*);
 - **Discord Inc.** (*Discord*);
 - **The Khronos Group Inc.** (*OpenXR*); or
 - **Aircraft and defense manufacturers or independent third-party DCS World module developers**.
